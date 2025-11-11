@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Самостійна робота №1</title>
+  <link rel="icon" type="image/x-icon" href="./img/favicon.ico"/>
+
+  <!-- ТЕМНА ТЕМА -->
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --panel:#121826;
+      --border:#253045;
+      --text:#e6eaf2;
+      --muted:#94a3b8;
+      --accent:#e11d48;
+      --link:#60a5fa;
+      --link-visited:#a78bfa;
+      --link-hover:#93c5fd;
+      --code:#0a0f1a;
+    }
+    * { box-sizing: border-box; }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    main{
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 16px 40px;
+    }
+    h1,h2,h3{ line-height:1.25; margin: 0.2em 0 0.4em; }
+    p{ margin: 0.2em 0 0.6em; }
+    a{
+      color:var(--link);
+      text-decoration: none;
+      border-bottom: 1px dashed transparent;
+    }
+    a:hover{ color:var(--link-hover); border-bottom-color: currentColor; }
+    a:visited{ color:var(--link-visited); }
+    .muted{ color:var(--muted); }
+    .badge{
+      color: var(--accent);
+      font-weight: 700;
+      margin: 0 0 10px;
+    }
+
+    .card{
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 0 0 14px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,.05), 0 10px 18px rgba(0,0,0,.25);
+    }
+
+    table{ width:100%; border-collapse: collapse; margin: 6px 0; }
+    th, td{ border:1px solid var(--border); padding:10px; }
+    th{ background: rgba(148,163,184,0.1); text-align:left; }
+
+    img{ max-width: 100%; height: auto; border-radius: 6px; }
+
+    pre{
+      background: var(--code);
+      border: 1px solid var(--border);
+      padding: 12px;
+      border-radius: 8px;
+      overflow:auto;
+      white-space: pre;
+    }
+
+    .float-left{ float:left; width:42px; height:42px; margin: 0 10px 6px 0;}
+    .float-right{ float:right; width:42px; height:42px; margin: 0 0 6px 10px;}
+    .clear { clear: both; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <p class="badge">Приклад №1</p>
+    <h1>Мій перший заголовок</h1>
+    <p>Мій перший параграф.</p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №2</p>
+    <h1>Це заголовок 1</h1>
+    <h2>Це заголовок 2</h2>
+    <h3>Це заголовок 3</h3>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №3</p>
+    <p>Це параграф.</p>
+    <p>Це інший параграф.</p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №4</p>
+    <a href="https://w3schoolsua.github.io/">Це посилання</a>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №5</p>
+    <img src="https://img.freepik.com/free-photo/painting-mountain-lake-with-mountain-background_188544-9126.jpg" alt="Пейзаж" width="104" height="142"/>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №6</p>
+    <button type="button" onclick="alert('👍👍👍')">Натисніть мене</button>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №7</p>
+    <h2>Невпорядкований список HTML</h2>
+    <ul>
+      <li>Кава</li><li>Чай</li><li>Молоко</li>
+    </ul>
+
+    <h2>Впорядкований список HTML</h2>
+    <ol>
+      <li>Кава</li><li>Чай</li><li>Молоко</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №8</p>
+    <p>Це параграф<br>з обривом рядка.</p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №9</p>
+    <img src="https://www.w3schools.com/html/img_girl.jpg" alt="Дівчина в жакеті"/>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №10</p>
+    <p style="color:#ff6b6b">Це параграф червоного кольору.</p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №11</p>
+    <p title="Я виринаюча підказка">Це параграф.</p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №12</p>
+    <p>Цей параграф містить багато рядків у вихідному коді, але браузер ігнорує їх.</p>
+    <p>Цей параграф містить багато місця у вихідному коді, але браузер ігнорує його.</p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №13</p>
+    <p>Цей<br>параграф<br>має розриви рядка.</p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №14</p>
+    <p>
+      Зродились ми великої години,<br>
+      З пожеж війни і з полум'я вогнів,<br>
+      Плекав нас біль по втраті України,<br>
+      Кормив нас гнів і злість на ворогів.
+    </p>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №15</p>
+    <pre>І ось ідем у бою життєвому.
+Міцні, тверді, незламні мов граніт,
+Бо плач не дав свободи ще нікому,
+А хто борець, той здобуває світ.</pre>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №16</p>
+    <a href="https://www.w3schools.com/html/">HTML уроки для початківців онлайн</a>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №17</p>
+    <a href="https://www.w3schools.com/" target="_blank" rel="noopener">Відвідайте W3Schools!</a>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №18</p>
+    <a href="https://www.w3schools.com/html/" target="_top">HTML5 Підручник!</a>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №19</p>
+    <a href="https://www.w3schools.com/html/" title="Перейти на уроки по HTML для початківців">Уроки по HTML для початківців</a>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №20</p>
+    <h2 id="C4">Розділ 4</h2>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №21</p>
+    <a href="#C4">Перейти до розділу 4</a>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №22</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Rotating_earth_%28large%29.gif/200px-Rotating_earth_%28large%29.gif" alt="Обертання Землі"/>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №23</p>
+    <p>
+      <img class="float-right" src="https://static.vecteezy.com/vite/assets/photo-masthead-375-b8ae1548.webp" alt="Smiley face">
+      Зображення буде плавати праворуч від тексту.
+    </p>
+    <p class="clear">
+      <img class="float-left" src="https://static.vecteezy.com/vite/assets/photo-masthead-375-b8ae1548.webp" alt="Smiley face">
+      Зображення буде плавати ліворуч від тексту.
+    </p>
+    <div class="clear"></div>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №24</p>
+    <img src="./img/workplace.jpg" alt="Workplace" usemap="#workmap">
+    <map name="workmap">
+      <area shape="rect" coords="34,44,270,350" alt="Комп’ютер" href="computer.html">
+      <area shape="rect" coords="290,172,333,250" alt="Телефон" href="phone.html">
+      <area shape="circle" coords="337,300,44" alt="Кава" href="coffee.html">
+    </map>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №25</p>
+    <table>
+      <tr><th>Firstname</th><th>Lastname</th><th>Age</th></tr>
+      <tr><td>Jill</td><td>Smith</td><td>50</td></tr>
+      <tr><td>Eve</td><td>Jackson</td><td>94</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №26</p>
+    <table>
+      <tr><th>Name</th><th colspan="2">Telephone</th></tr>
+      <tr><td>Bill Gates</td><td>55577854</td><td>55577855</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №27</p>
+    <table>
+      <tr><th>Name:</th><td>Bill Gates</td></tr>
+      <tr><th rowspan="2">Telephone:</th><td>55577854</td></tr>
+      <tr><td>55577855</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №28</p>
+    <table>
+      <caption>Monthly savings</caption>
+      <tr><th>Month</th><th>Savings</th></tr>
+      <tr><td>January</td><td>$100</td></tr>
+      <tr><td>February</td><td>$50</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №29</p>
+    <table id="t01">
+      <tr><th>Firstname</th><th>Lastname</th><th>Age</th></tr>
+      <tr><td>Eve</td><td>Jackson</td><td>94</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №30</p>
+    <table>
+      <tr><th>Ім'я</th><th>Прізвище</th><th>Вік</th></tr>
+      <tr style="height:200px"><td>Jill</td><td>Smith</td><td>50</td></tr>
+      <tr><td>Eve</td><td>Jackson</td><td>94</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №31</p>
+    <table>
+      <tr><th colspan="2">Ім'я</th><th>Вік</th></tr>
+      <tr><td>Jill</td><td>Smith</td><td>50</td></tr>
+      <tr><td>Eve</td><td>Jackson</td><td>94</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №32</p>
+    <table>
+      <caption>Щомісячна економія</caption>
+      <tr><th>Місяць</th><th>Економія</th></tr>
+      <tr><td>Січень</td><td>$100</td></tr>
+      <tr><td>Лютий</td><td>$50</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №33</p>
+    <table>
+      <tr><th colspan="2">Ім’я</th><th>Вік</th></tr>
+      <tr><td>Jill</td><td>Smith</td><td>43</td></tr>
+      <tr><td>Eve</td><td>Jackson</td><td>57</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №34</p>
+    <table>
+      <tr><th>Name</th><td>Jill</td></tr>
+      <tr><th rowspan="2">Phone</th><td>555-1234</td></tr>
+      <tr><td>555-8745</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №35</p>
+    <table>
+      <colgroup>
+        <col span="2" style="background-color: rgba(150,212,212,0.15)">
+        <col span="2" style="background-color: rgba(236,72,153,0.10)">
+      </colgroup>
+      <tr><th>MON</th><th>TUE</th><th>WED</th><th>THU</th></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №36</p>
+    <ul><li>Coffee</li><li>Tea</li><li>Milk</li></ul>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №37</p>
+    <ul style="list-style-type:disc;"><li>Coffee</li><li>Tea</li><li>Milk</li></ul>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №38</p>
+    <ul style="list-style-type:circle;"><li>Coffee</li><li>Tea</li><li>Milk</li></ul>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №39</p>
+    <ul style="list-style-type:square;"><li>Coffee</li><li>Tea</li><li>Milk</li></ul>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №40</p>
+    <ul style="list-style-type:none;"><li>Coffee</li><li>Tea</li><li>Milk</li></ul>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №41</p>
+    <ol><li>Coffee</li><li>Tea</li><li>Milk</li></ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №42</p>
+    <ol type="1"><li>Кава</li><li>Чай</li><li>Молоко</li></ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №43</p>
+    <ol type="A"><li>Кава</li><li>Чай</li><li>Молоко</li></ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №44</p>
+    <ol type="a"><li>Кава</li><li>Чай</li><li>Молоко</li></ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №45</p>
+    <ol type="I"><li>Кава</li><li>Чай</li><li>Молоко</li></ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №46</p>
+    <ol type="i"><li>Кава</li><li>Чай</li><li>Молоко</li></ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №47</p>
+    <ol start="50"><li>Кава</li><li>Чай</li><li>Молоко</li></ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №48</p>
+    <ol>
+      <li>Кава</li>
+      <li>Чай
+        <ol>
+          <li>Чорний чай</li>
+          <li>Зелений чай</li>
+        </ol>
+      </li>
+      <li>Молоко</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №49</p>
+    <dl>
+      <dt>Кава</dt><dd>— чорний гарячий напій</dd>
+      <dt>Молоко</dt><dd>— білий холодний напій</dd>
+    </dl>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №50</p>
+    <form>
+      Ім’я:<br>
+      <input type="text" name="firstname"><br>
+      Прізвище:<br>
+      <input type="text" name="lastname">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №51</p>
+    <form>
+      <input type="radio" name="gender" value="male" checked> Чоловіча<br>
+      <input type="radio" name="gender" value="female"> Жіноча<br>
+      <input type="radio" name="gender" value="other"> Інше
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №52</p>
+    <form action="/action_page.html">
+      Ім’я:<br>
+      <input type="text" name="firstname" value="Mickey"><br>
+      Прізвище:<br>
+      <input type="text" name="lastname" value="Mouse"><br><br>
+      <input type="submit" value="Відправити">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №53</p>
+    <form action="/action_page.html">
+      <label for="fname-53">Ім’я:</label><br>
+      <input type="text" id="fname-53" name="fname" value="John"><br>
+      <label for="lname-53">Прізвище:</label><br>
+      <input type="text" id="lname-53" name="lname" value="Doe"><br><br>
+      <input type="submit" value="Відправити">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №54</p>
+    <input name="firstname" type="text" placeholder="Ім’я">
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №55</p>
+    <select name="cars">
+      <option value="volvo">Volvo</option>
+      <option value="saab">Saab</option>
+      <option value="fiat" selected>Fiat</option>
+      <option value="audi">Audi</option>
+    </select>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №56</p>
+    <select name="cars" size="3">
+      <option value="volvo">Volvo</option>
+      <option value="saab">Saab</option>
+      <option value="fiat">Fiat</option>
+      <option value="audi">Audi</option>
+    </select>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №57</p>
+    <select name="cars" size="4" multiple>
+      <option value="volvo">Volvo</option>
+      <option value="saab">Saab</option>
+      <option value="fiat">Fiat</option>
+      <option value="audi">Audi</option>
+    </select>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №58</p>
+    <textarea name="message" rows="10" cols="30">The cat was playing in the garden.</textarea>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №59</p>
+    <textarea name="message" style="width:200px;height:600px;">The cat was playing in the garden.</textarea>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №60</p>
+    <button type="button" onclick="alert('Слава Україні!')">Тицни мене!</button>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №61</p>
+    <form action="/action_page.html">
+      <input list="browsers">
+      <datalist id="browsers">
+        <option value="Internet Explorer">
+        <option value="Firefox">
+        <option value="Chrome">
+        <option value="Opera">
+        <option value="Safari">
+      </datalist>
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №62</p>
+    <form action="/action_page.html" oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+      0 <input type="range" id="a" name="a" value="50"> 100 +
+      <input type="number" id="b" name="b" value="50"> =
+      <output name="x" for="a b"></output>
+      <br><br>
+      <input type="submit">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №63</p>
+    <form action="/action_page.html">
+      Ім’я:<br>
+      <input type="text" name="firstname" value="Mickey"><br>
+      Прізвище:<br>
+      <input type="text" name="lastname" value="Mouse"><br><br>
+      <input type="submit" value="Надіслати">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №64</p>
+    <form>
+      <input type="checkbox" name="vehicle1" value="Bike"> Я маю байк<br>
+      <input type="checkbox" name="vehicle2" value="Car"> Я маю авто
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №65</p>
+    <input type="button" onclick="alert('Слава Україні!')" value="Тицни мене!">
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №66</p>
+    <form action="">
+      Ім’я:<br>
+      <input type="text" name="firstname" value="John" size="40">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №67</p>
+    <form action="">
+      Ім’я:<br>
+      <input type="text" name="firstname" maxlength="10">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №68</p>
+    <form action="/action_page.html" id="form1">
+      <label for="fname-69">Ім’я:</label>
+      <input type="text" id="fname-69" name="fname"><br><br>
+      <input type="submit" value="Submit">
+    </form>
+    <label for="lname-69">Прізвище:</label>
+    <input type="text" id="lname-69" name="lname" form="form1">
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №69</p>
+    <form action="/action_page.html">
+      <label for="fname-70">Ім’я:</label>
+      <input type="text" id="fname-70" name="fname"><br><br>
+      <label for="lname-70">Прізвище:</label>
+      <input type="text" id="lname-70" name="lname"><br><br>
+      <input type="submit" value="Відправити">
+      <input type="submit" formaction="/action_page2.html" value="Відправити як адмін">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №70</p>
+    <form action="/action_page_binary.asp" method="post">
+      <label for="fname-71">Ім’я:</label>
+      <input type="text" id="fname-71" name="fname"><br><br>
+      <input type="submit" value="Submit">
+      <input type="submit" formenctype="multipart/form-data" value="Submit as Multipart/form-data">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №71</p>
+    <form action="/action_page.html" method="get">
+      <label for="fname-72">Ім'я:</label>
+      <input type="text" id="fname-72" name="fname"><br><br>
+      <label for="lname-72">Прізвище:</label>
+      <input type="text" id="lname-72" name="lname"><br><br>
+      <input type="submit" value="Надіслати за допомогою GET">
+      <input type="submit" formmethod="post" value="Надіслати за допомогою POST">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №72</p>
+    <form action="/action_page.html">
+      <label for="fname-73">Ім'я:</label>
+      <input type="text" id="fname-73" name="fname"><br><br>
+      <label for="lname-73">Прізвище:</label>
+      <input type="text" id="lname-73" name="lname"><br><br>
+      <input type="submit" value="Відправити">
+      <input type="submit" formtarget="_blank" value="Відправити в нове вікно/вкладку">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №73</p>
+    <form action="/action_page.html">
+      <label for="email-74">Введіть ваш email:</label>
+      <input type="email" id="email-74" name="email"><br><br>
+      <input type="submit" value="Відправити">
+      <input type="submit" formnovalidate value="Відправити без перевірки">
+    </form>
+  </section>
+
+  <section class="card">
+    <p class="badge">Приклад №74</p>
+    <form action="/action_page.html" novalidate>
+      <label for="email-75">Введіть ваш email:</label>
+      <input type="email" id="email-75" name="email"><br><br>
+      <input type="submit" value="Відправити">
+    </form>
+  </section>
+
+</main>
+</body>
+</html>
